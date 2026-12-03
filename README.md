@@ -1,15 +1,7 @@
-# DISCORD SERVER
-- if you wanna join
-- https://discord.gg/eqyfAymHGK
+# HatClient-ChilloutVR-Client Archive
 
-# HatClient-ChilloutVR-Client
-
- - Basic features for now as I have not put much effort into this
- - if this gets more traction i may continue updating this
-
-# Requirements
-- melonloader
-- thats it
+ - this was made entirely with AI
+ - i was testing antigravity and made this not knowing much abt chilloutvr, its pretty shit and useless but it works
  
 # Features
 ### Movement 
